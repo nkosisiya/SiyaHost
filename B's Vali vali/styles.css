@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  background: #fff4f6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Window */
+.window {
+  background: #fff;
+  width: 680px;
+  max-width: 90vw;
+  border-radius: 28px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+/* Top bar */
+.window-bar {
+  background: linear-gradient(to right, #ffe1e7, #fff1e6);
+  padding: 1rem 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+}
+
+.pink { background: #ff9aa2; }
+.peach { background: #ffd1a8; }
+.cream { background: #fff0c2; }
+
+.url {
+  margin: 0 auto;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+/* Content */
+.content {
+  padding: 3rem;
+  text-align: center;
+}
+
+h1 {
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.main-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 22px;
+  object-fit: cover;
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+button {
+  font-family: inherit;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 0.8rem 2rem;
+  border-radius: 999px;
+  border: 2px solid #000;
+  background: #ffd6da;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #000;
+}
+
+#noBtn {
+  background: #ffe8d6;
+}
+
+/* Final page */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem; /* more space between figures */
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.gallery figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;           /* same width for all images */
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4/5;      /* keeps same aspect ratio as first image */
+  object-fit: cover;       /* crops excess, keeps image proportional */
+  border-radius: 8px;
+  display: block;
+}
+
+.gallery figcaption {
+  margin-top: 0.75rem;     /* more space from image */
+  text-align: center;
+  font-family: 'Lora', serif; /* elegant caption font */
+  font-size: 0.85rem;      /* smaller font */
+  font-weight: 700;        /* bold captions */
+  color: #d6456b;          /* match song caption color */
+  word-wrap: break-word;   /* ensures long captions don't overflow */
+}
+
+.final-message {
+  line-height: 1.8;
+  margin: 2.5rem 0;
+  font-size: 1.05rem;
+}
+
+.reply textarea {
+  width: 100%;
+  margin-top: 1.5rem;
+  border-radius: 16px;
+  padding: 1rem;
+  border: 1px solid #f1b6bd;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.whatsapp a {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.9rem 2.2rem;
+  background: #25d366;
+  color: white;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.gallery figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 150px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.gallery figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.gallery figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-family: 'Lora', serif; /* Different font from Poppins */
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #d6456b; /* optional: match song caption color */
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem; /* increase space between figures */
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.gallery figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;           /* same width for all images */
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4/5;      /* keeps same aspect ratio as first image */
+  object-fit: cover;       /* crops excess, keeps image proportional */
+  border-radius: 8px;
+  display: block;
+}
+
+.gallery figcaption {
+  margin-top: 0.75rem;     /* more space from image */
+  text-align: center;
+  font-family: 'Lora', serif; /* elegant caption font */
+  font-size: 0.85rem;      /* smaller font */
+  font-weight: 500;
+  color: #d6456b;          /* match song caption color */
+  word-wrap: break-word;   /* ensures long captions don't overflow */
+}
+
+
